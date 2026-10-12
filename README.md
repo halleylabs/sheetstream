@@ -1,5 +1,7 @@
 # sheetstream
 
+<sub>A <a href="https://halleylabs.dev">Halley</a> project</sub>
+
 Read and write XLSX and CSV files of any size from Node.js without ever holding all the rows in JavaScript.
 
 ![Writing 1M rows to xlsx: sheetstream 82 MB, exceljs streaming 749 MB, SheetJS 3.3 GB, exceljs default crashes](assets/memory.png)

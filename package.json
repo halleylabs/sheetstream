@@ -4,11 +4,11 @@
   "description": "Streaming XLSX and CSV read and write for Node.js and Bun, written in Rust. Never holds all rows in JS.",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/anzal1/sheetstream.git"
+    "url": "git+https://github.com/halleylabs/sheetstream.git"
   },
-  "homepage": "https://github.com/anzal1/sheetstream#readme",
+  "homepage": "https://github.com/halleylabs/sheetstream#readme",
   "bugs": {
-    "url": "https://github.com/anzal1/sheetstream/issues"
+    "url": "https://github.com/halleylabs/sheetstream/issues"
   },
   "license": "MIT",
   "author": "Anzal Abidi",
